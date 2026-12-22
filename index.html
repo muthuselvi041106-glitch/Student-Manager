@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusSphere | Student Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="app-shell">
+<aside class="sidebar"><a class="brand" href="#"><span class="brand-mark">C</span><span>campus<span class="brand-light">sphere</span></span></a>
+<div class="side-label">WORKSPACE</div><a class="side-link active" href="#overview">▦ &nbsp; Overview</a><a class="side-link" href="#students">♙ &nbsp; Students</a><a class="side-link" href="#add-student">＋ &nbsp; Add student</a>
+<div class="side-label mt-4">YOUR CAMPUS</div><div class="campus-card"><div class="campus-icon">✦</div><div><b>Academic year</b><small>2026 – 2027</small></div></div>
+<div class="sidebar-bottom"><div class="avatar">AD</div><div><b>Admin Desk</b><small>Portal administrator</small></div><span class="dots">•••</span></div></aside>
+<main class="main-content">
+<header class="topbar"><div><div class="eyebrow">CAMPUS MANAGEMENT WORKSPACE</div><h1>Good afternoon, Admin <span class="wave">✦</span></h1><p class="subheading">Here’s what’s happening across your campus today.</p></div><div class="top-actions"><span class="status-dot"></span><span class="live-text">All systems live</span><div class="top-avatar">AD</div></div></header>
+<section id="overview" class="stats-grid">
+<article class="stat-card stat-purple"><div class="stat-top"><span>Total students</span><span class="stat-icon">♙</span></div><div class="stat-number" id="totalCount">3</div><div class="stat-foot"><b>↗ Live count</b><span>Registered records</span></div><div class="sparkline">▁ ▃ ▂ ▅ ▄ ▆ ▇</div></article>
+<article class="stat-card stat-blue"><div class="stat-top"><span>Courses</span><span class="stat-icon">▤</span></div><div class="stat-number" id="courseCount">3</div><div class="stat-foot"><b>● Active</b><span>Unique courses</span></div><div class="sparkline">▂ ▃ ▅ ▃ ▆ ▄ ▇</div></article>
+<article class="stat-card stat-green"><div class="stat-top"><span>Average age</span><span class="stat-icon">◷</span></div><div class="stat-number" id="averageAge">20.3</div><div class="stat-foot"><b>✓ Updated</b><span>Across all records</span></div><div class="sparkline">▃ ▄ ▂ ▅ ▃ ▆ ▅</div></article></section>
+<section class="content-grid">
+<article class="panel form-panel" id="add-student"><div class="panel-heading"><div><span class="section-kicker">STUDENT DIRECTORY</span><h2 id="formHeading">Add a student</h2><p>Fill in the details to create a new record.</p></div><span class="heading-icon">＋</span></div>
+<form id="studentForm"><input type="hidden" id="editIndex" value="-1">
+<label for="studentName">Full name</label><input id="studentName" class="form-control custom-input" type="text" placeholder="e.g. Muthuselvi M" required>
+<div class="two-fields"><div><label for="rollNo">Roll number</label><input id="rollNo" class="form-control custom-input" type="text" placeholder="e.g. 23CSE101" required></div><div><label for="age">Age</label><input id="age" class="form-control custom-input" type="number" min="1" max="100" placeholder="20" required></div></div>
+<label for="course">Department / Course</label><input id="course" class="form-control custom-input" type="text" placeholder="e.g. B.E. Computer Science" required>
+<div class="form-buttons"><button class="btn-primary-custom" type="submit" id="saveBtn">Add student ↗</button><button class="btn-reset" type="button" id="cancelBtn">Clear</button></div><div class="form-message" id="message" role="status"></div></form></article>
+<article class="panel insight-panel"><div class="insight-orb orb-one"></div><div class="insight-orb orb-two"></div><span class="section-kicker light-kicker">CAMPUS INSIGHT</span><h2>Your student<br>community, at a glance.</h2><p>Keep every student record organised, searchable and easy to update from one simple workspace.</p><div class="insight-bottom"><span class="insight-star">✦</span><span>One place. Every record.</span></div></article></section>
+<section class="panel directory-panel" id="students"><div class="directory-header"><div><span class="section-kicker">MANAGE RECORDS</span><h2>Student directory <span class="count-pill" id="directoryCount">03</span></h2><p>View, search and manage your registered students.</p></div><div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search by name, roll no..."></div></div>
+<div class="table-responsive"><table class="table student-table align-middle mb-0"><thead><tr><th>STUDENT</th><th>ROLL NUMBER</th><th>COURSE</th><th>AGE</th><th class="text-end">ACTIONS</th></tr></thead><tbody id="studentRows"></tbody></table></div>
+<div class="table-footer"><span id="showingText">Showing 3 student records</span><span class="footer-note"><span class="mini-dot"></span> Changes saved in this browser</span></div></section>
+<footer>© 2026 CampusSphere <span>Designed for smarter campus management</span></footer></main></div><script src="script.js"></script></body></html>
